@@ -1,0 +1,1 @@
+invalid wontfix duplicate – Issues с такими метками не будут регистрироваться скриптом github-changelog-generator
