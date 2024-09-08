@@ -6,7 +6,7 @@
 > рабочая ветка — **"ruRuText"**, все новые ветки начинаем только от неё, ветку *main* вообще **не** трогаем.
 >
 > Рабочие документы на данный момент:  
-> (везде файлы из ruRu региона)  
+> _(везде они из ruRu региона)_   
 >[**FILE 1**](https://github.com/ShiningTwist/rs_mr_rus_locale/blob/ruRuText/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMR-Units_Mod.SC2Mod/ruRU.SC2Data/LocalizedData/GameStrings.txt) – GameStrings из RSMR-Units_Mod,   
 >[**FILE 2**](https://github.com/ShiningTwist/rs_mr_rus_locale/blob/ruRuText/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMRmod.SC2Mod/ruRU.SC2Data/LocalizedData/GameStrings.txt) – GameStrings из RSMRmod,   
 >[**FILE 3**](https://github.com/ShiningTwist/rs_mr_rus_locale/blob/ruRuText/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMRlocal.SC2Mod/ruRU.SC2Data/LocalizedData/GameStrings.txt) – GameStrings из RSMRlocal,     (_является частью_ [**FILE 5**](https://github.com/ShiningTwist/rs_mr_rus_locale/tree/ruRuText/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMRlocal.SC2Mod))    
