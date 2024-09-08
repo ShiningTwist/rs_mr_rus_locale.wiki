@@ -8,8 +8,8 @@
 > Рабочие документы на данный момент:  
 >[**FILE 1**](https://github.com/ShiningTwist/rs_mr_rus_locale/blob/ruRuText/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMR-Units_Mod.SC2Mod/ruRU.SC2Data/LocalizedData/GameStrings.txt) – GameStrings из Юнитсов,   
 >[**FILE 2**](https://github.com/ShiningTwist/rs_mr_rus_locale/blob/ruRuText/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMRmod.SC2Mod/ruRU.SC2Data/LocalizedData/GameStrings.txt) – GameStrings из РСМРмода,   
->[**FILE 3**](https://github.com/ShiningTwist/rs_mr_rus_locale/blob/ruRuText/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMRlocal.SC2Mod/ruRU.SC2Data/LocalizedData/GameStrings.txt) – GameStrings из РУ Локали,  
->[**FILE 4**](https://github.com/ShiningTwist/rs_mr_rus_locale/blob/main/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMRlocal.SC2Mod/ruRU.SC2Data/LocalizedData/ConversationStrings.txt) – ConversationStrings из РУ Локали;      
+>[**FILE 3**](https://github.com/ShiningTwist/rs_mr_rus_locale/blob/ruRuText/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMRlocal.SC2Mod/ruRU.SC2Data/LocalizedData/GameStrings.txt) – GameStrings из РУ Локали,     (_является частью_ [**FILE 5**](https://github.com/ShiningTwist/rs_mr_rus_locale/tree/ruRuText/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMRlocal.SC2Mod))    
+>[**FILE 4**](https://github.com/ShiningTwist/rs_mr_rus_locale/blob/main/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMRlocal.SC2Mod/ruRU.SC2Data/LocalizedData/ConversationStrings.txt) – ConversationStrings из РУ Локали;    (_является частью_ [**FILE 5**](https://github.com/ShiningTwist/rs_mr_rus_locale/tree/ruRuText/Work_zone/RSMR_MOD_DirTree/StarCraft%20II/Mods/RSMRlocal.SC2Mod))   
 >(по этим ссылкам вы можете перейти к соответствующему файлу в репозитории. Со временем этот список будет пополняться)    
     
    
